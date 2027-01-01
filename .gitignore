@@ -1,0 +1,44 @@
+# ---------- Secrets / credentials (NEVER commit) ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.ppk
+credentials
+config
+.aws/
+
+# ---------- Python ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---------- Data files (keep the repo light, avoid leaking data) ----------
+*.csv
+*.parquet
+*.snappy.parquet
+*.xlsx
+*.db
+*.sqlite3
+data/
+output/
+_delta_log/
+!sample_data/*.csv
+
+# ---------- Logs / temp ----------
+*.log
+logs/
+tmp/
+temp/
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
