@@ -2,7 +2,7 @@ import boto3
 import os
 from dotenv import load_dotenv
 
-load_dotenv("d:/aws/.env")
+load_dotenv("your-env-file-path")  # Replace with the path to your .env file
 
 aws_access_key_id = os.getenv("aws_access_key_id")
 aws_secret_access_key = os.getenv("aws_secret_access_key")
